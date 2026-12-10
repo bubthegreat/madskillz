@@ -19,7 +19,8 @@ madskillz/
 │       │   └── plugin.json
 │       ├── .mcp.json             # Suno MCP server, https://api.suno.com/mcp
 │       └── skills/
-│           └── cultural-fusion-album/
+│           ├── cultural-fusion-album/
+│           └── song-sketch/      # one song: TOML spec -> MIDI + mp3 guide track + Suno prompt
 ├── rules/
 │   └── global.md                 # always-loaded rules, imported by ~/.claude/CLAUDE.md
 └── README.md
@@ -47,6 +48,11 @@ builds a concept album (fusion and/or traditional) with Suno prompts, original-l
 and notes, and creates it in Suno. It bundles the official Suno MCP
 (`https://api.suno.com/mcp`); after installing, run `/mcp` and sign in to Suno. Songs use your
 own Suno credits.
+
+The same plugin holds `song-sketch`, for a single original song. The agent writes one small
+TOML spec (lyrics, chords, style). A Python script (`uv run`) builds the arrangement, the
+melody, a MIDI file, an mp3 guide track and paste-ready Suno fields. Upload the mp3 to Suno
+and cover it in the target style.
 
 Then make `~/.claude/CLAUDE.md` import the global rules:
 
