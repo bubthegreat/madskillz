@@ -12,7 +12,7 @@
     },
     {
       "name": "cultural-fusion-album",
-      "description": "Researched concept albums about a culture's history: period-correct instruments, original-language lyrics, Suno prompts and notes, created in Suno. Requires the Suno MCP (bundled).",
+      "description": "Researched concept albums about a culture's history: period-correct instruments, original-language lyrics, Suno prompts and notes, created in Suno. Also song-sketch: one original song from a TOML spec, with a Python-built mp3 guide track to upload. Requires the Suno MCP (bundled).",
       "source": "./plugins/cultural-fusion-album",
       "category": "creativity"
     }
