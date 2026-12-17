@@ -32,6 +32,29 @@ Craft rules:
 - **Ground abstractions in the concrete.** Use a short everyday example or analogy for each
   genuinely abstract idea, then connect it back to the precise term.
 
+## Register rules — how a sentence has to behave
+
+These are the owner's standing rules. They apply to every sentence of the manuscript. They are
+part of the default, not a style preference a writer may trade away.
+
+1. **Short declarative sentences, one idea each.** Say the thing, then stop. If a sentence holds
+   two ideas, it is two sentences. Long sentences are where a claim hides from the reader.
+2. **Gloss every technical term in-line, at first use.** Give the plain meaning right there in the
+   sentence, not only in the Glossary. The reader should never have to jump to the back to keep
+   reading. The Glossary is the second copy, not the first.
+3. **No sarcasm and no colloquialism.** No winks, no slang, no jokes at a source's expense. The
+   reader cannot tell a dry joke from a finding, and a reader in another country cannot tell it
+   from an idiom.
+4. **Clear referents.** Never use a pronoun that could point at two things. If "it" or "this" or
+   "they" could mean either of two nouns in the sentence before, name the noun again. Repeating a
+   noun is cheap. A reader guessing wrong is not.
+5. **One bound per claim, stated once, next to the claim.** A bound is the limit on what the claim
+   covers — the caveat that says how far the reader may carry it. Write the strongest bound, put it
+   beside the claim, and write it once. Never stack qualifiers. "May possibly suggest, in some
+   settings, that…" states no bound at all; it only makes the sentence unfalsifiable. Pick the one
+   real limit and say it plainly. The full caveat lives once, in Methods or Limits; see
+   *Hedging* below for when a claim needs a bound at all.
+
 ## Numbers in the text
 
 A 9th-grade reader cannot read ".31 (−.07 to .69)" as "too few people to tell." So the prose says
@@ -65,8 +88,9 @@ replication/validation study. When the manuscript declares a specialist intended
 writer **and** the reviewers calibrate to that declared audience instead of the default.
 
 Absent an explicit declaration, **the 9th-grade default applies.** The override **raises the
-assumed-knowledge bar only — it never lowers the correctness or integrity bar**, and the
-Acronyms/Glossary machinery still applies in full.
+assumed-knowledge bar only — it never lowers the correctness or integrity bar**. The
+Acronyms/Glossary machinery still applies in full, and so do the register rules above: a
+specialist reader still gets short sentences, clear referents, and one bound per claim.
 
 ## Defer to correctness (unchanged)
 

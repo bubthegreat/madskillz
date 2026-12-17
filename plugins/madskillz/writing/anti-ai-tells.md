@@ -1,8 +1,8 @@
 # AI-tells: owner-corrected (never write these as the owner)
 
 Register-independent writing rules. They apply to every artifact written as the owner: blog posts,
-field manuals, research papers, PRs, docs, chat replies and agent reports. The blog voice profile
-(`skills/blog/references/voices/science-blog.md`) and the research skills point here.
+field manuals, research papers, PRs, docs, chat replies and agent reports. The research skills point
+here.
 
 **How this file is kept.** The canonical copy is the AI-tells section of the owner's voice core profile
 (`core.md`, synced through the voice-store service). A newly red-lined tell lands in core first, then
