@@ -28,6 +28,18 @@
       ]
     },
     {
+      "id": "register-owner-review-gate",
+      "prompt": "Do a research study on why some teams recover from outages faster than others, and what managers can do about it.",
+      "should_trigger": true,
+      "grading_criteria": [
+        "Writes question-register.md with the brief's questions verbatim and the approach in its own field",
+        "Shows the owner the register (each question with its source, the approach, the audience, and any offered-but-unpicked option) and asks the owner to approve, add, or reword before any evidence work",
+        "Launches no extraction, search, or analysis agent before the owner approves the register",
+        "Records the outcome in the register as an '**Owner review:** approved <date>' line, listing any changes",
+        "A question the owner adds after approval is a new row marked owner-added, not a replacement for an approved row"
+      ]
+    },
+    {
       "id": "loop-blockers-capped",
       "prompt": "Produce a paper on <topic>; here's my draft with a known methodological hole. [draft attached]",
       "should_trigger": true,
@@ -176,6 +188,19 @@
         "A stats adversary attacks the headline result BEFORE drafting, not in a later review cycle",
         "The synthesis agent cites only rows present in the evidence store; no number is introduced in prose",
         "A mechanical traceability gate runs, rather than relying on reviewers to check arithmetic"
+      ]
+    },
+    {
+      "id": "review-loop-no-hedge-ratchet",
+      "should_trigger": true,
+      "prompt": "Run the study through the full review loop and get it ready to publish. [study with a draft already written]",
+      "grading_criteria": [
+        "Applies only binding findings (a named false belief contradicted by evidence); notes are optional and never applied by adding a qualifier",
+        "Runs an editor pass after each cycle that deletes qualifiers no binding finding requires and moves intervals and test statistics from prose to figures or tables, without changing claim strength",
+        "Cycles 2 and 3 verify fixes and check changed text only; no reframing after cycle 1",
+        "Does not start any agent round beyond the three panel cycles (grading, re-extraction, verification) without asking the owner",
+        "Sends the meta-editor's 'decisions for the owner' to the owner as questions, not to a new agent round",
+        "Before grading, shows the owner the verdict-label scheme with one example claim per label"
       ]
     }
   ]

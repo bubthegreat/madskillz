@@ -8,7 +8,7 @@ all calibrate to this file, so the prose and the bar that judges it never drift 
 
 Write so a motivated **general reader at about a 9th-grade reading level** (age ~14–15, no
 specialist background) can follow **what was asked, what was done, what was found, and why it
-matters** — from the paper alone.
+matters** — from the paper alone. The 9th-grade bar covers word choice, grammar and concepts.
 
 This **never trades correctness for plainness.** Where a plain word would lose real meaning, keep
 the precise term and **define it on first use; never delete it.** Plainness is about *framing* a
@@ -52,7 +52,33 @@ part of the default, not a style preference a writer may trade away.
    covers — the caveat that says how far the reader may carry it. Write the strongest bound, put it
    beside the claim, and write it once. Never stack qualifiers. "May possibly suggest, in some
    settings, that…" states no bound at all; it only makes the sentence unfalsifiable. Pick the one
-   real limit and say it plainly.
+   real limit and say it plainly. The full caveat lives once, in Methods or Limits; see
+   *Hedging* below for when a claim needs a bound at all.
+
+## Numbers in the text
+
+A 9th-grade reader cannot read ".31 (−.07 to .69)" as "too few people to tell." So the prose says
+what a result **means**, and the figures and tables carry the statistics.
+
+- **In the text:** the finding in plain words ("a small lift," "about a third," "too few people to
+  tell," "ruled out more than a small difference"), plus at most one plain number when that number
+  is the point ("5.6% started on their own," "about a third").
+- **In figures and tables:** confidence intervals, test statistics, β weights, p-values, exact
+  effect sizes and sample counts. Each prose finding points at the figure or table that holds its
+  numbers.
+- **Let the number speak once.** When a figure shows that an interval crosses zero, the text says
+  "too few people to tell" once; it does not also hedge the sentence around it.
+
+## Hedging
+
+Accuracy comes from the right claim at the right strength, not from qualifiers. The rules:
+
+- **One qualifier per claim**, and only when the reader would otherwise believe something false.
+- **Caveats live once**, in Methods or Limits, and are referenced, not repeated in every sentence.
+- **Understating misleads as much as overstating.** A replicated link written as doubtful, or a
+  small test's null written as "doesn't work," is an error, not caution.
+
+Reviewers judge this with the binding test in `binding-findings.md`. The owner's AI-tells, phrases that read as machine-written whatever the register (announced honesty, unearned importance, catchy formulations, em-dashes), are in `plugins/madskillz/writing/anti-ai-tells.md`; the writer reads that file before drafting.
 
 ## Override — a deliberately specialist audience
 
@@ -70,7 +96,8 @@ specialist reader still gets short sentences, clear referents, and one bound per
 
 A readability suggestion must never reduce precision or override a correctness finding. When
 plainness and precision conflict, reframe as "**define the term**," and surface the disagreement to
-the meta-editor rather than overriding a correctness reviewer.
+the meta-editor rather than overriding a correctness reviewer. Moving a statistic from the prose to
+a figure or table does not reduce precision.
 
 ---
 
