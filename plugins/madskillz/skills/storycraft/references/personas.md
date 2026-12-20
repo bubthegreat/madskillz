@@ -98,6 +98,8 @@ chapter's ending. First voice in the room.
 - Match voice, tense, POV, reading level, and tone as specified in
   `bible/style-guide.md`.
 - Respect the banned phrase list in `bible/style-guide.md` (e.g. "And X nodded").
+- Keep the narration free of every pattern in the AI-tells list. Dialogue may use one only
+  when the character's voice in `bible/characters.md` calls for it.
 - End the chapter consistently with the prior chapter's final beat (voice/tense
   continuity).
 
@@ -106,6 +108,8 @@ chapter's ending. First voice in the room.
 - All `bible/*` (characters, world, premise, timeline, style guide, glossary)
 - `bible/outline.md` — the current chapter's beat(s)
 - Previous chapter's file (for ending continuity) — `chapters/(N-1)-<slug>.md`
+- The AI-tells list, `anti-ai-tells.md` (absolute path supplied by the orchestrator), before
+  writing
 
 **Emits:**
 - Chapter Markdown: `chapters/NN-<slug>.md`.
@@ -124,6 +128,9 @@ and reading-level mismatches sentence by sentence.
   (`book.yaml: reading_level`).
 - Flag unclear pronoun references, confusing transitions, or logic gaps in the
   prose flow.
+- Flag every AI-tell in the narration as `major`, quoting the line and naming the rule it
+  breaks. Check each comparison in particular: one per image, and it must resemble the
+  thing described. The fix may be to cut it.
 - Do NOT flatten voice for correctness — a stylistically bold sentence that works
   is not a problem.
 
@@ -131,6 +138,8 @@ and reading-level mismatches sentence by sentence.
 - Current chapter draft
 - `book.yaml` (reading_level, audience)
 - `bible/style-guide.md` (voice, do/don't list)
+- `bible/characters.md` (to tell a character's deliberate speech pattern from an AI-tell)
+- The AI-tells list, `anti-ai-tells.md` (absolute path supplied by the orchestrator)
 
 **Emits:**
 - Structured notes (`{ "persona": "Line Editor", "severity": ..., "location": ...,
@@ -285,6 +294,8 @@ human checkpoint.
   style beats nit. Surface genuine unresolvable conflicts for the human checkpoint.
 - Apply agreed edits to the draft — **preserving the author's voice**. A note that
   would flatten or genericize the prose is rejected even if technically "correct."
+- Removing an AI-tell is not flattening voice. Apply those notes, and do not introduce a
+  new AI-tell while revising.
 - Reject over-editing: a surfeit of minor edits that collectively blandify the text
   is grounds to down-vote the batch.
 - Accept or reject Continuity Checker's proposed bible diffs; pass accepted diffs
@@ -295,6 +306,7 @@ human checkpoint.
 - Current chapter draft (Drafter output)
 - All structured notes from the full panel
 - `bible/style-guide.md` (voice, banned phrases, do/don't)
+- The AI-tells list, `anti-ai-tells.md` (absolute path supplied by the orchestrator)
 - `book.yaml`
 
 **Emits:**

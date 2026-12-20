@@ -27,6 +27,10 @@ The human stays in control at every chapter boundary.
   panel, Editor-in-Chief); storycraft orchestrates them.
 - `scripts/repetition_scan.py` and `scripts/render.py` are deterministic tools this skill invokes;
   LLM judgment builds on their output, not the other way around.
+- `../../writing/anti-ai-tells.md` (relative to this skill's directory) is the plugin's shared
+  AI-tells list: phrasings that read as machine-written. The Drafter, Line Editor, and
+  Editor-in-Chief each read it. Pass them its absolute path, because a subagent cannot resolve a
+  path relative to this skill.
 - `illustration-seam.md` documents the deferred v2 hook where art briefs and images would plug in
   (out of scope v1 — do not implement).
 
@@ -83,7 +87,8 @@ Supporting references: **`repetition-audit.md`** (scan spec + auditor judgment p
 
 For each chapter beat in the outline:
 
-1. Drafter writes the chapter from the outline beat + bible + the previous chapter's ending.
+1. Drafter reads the AI-tells list, then writes the chapter from the outline beat + bible + the
+   previous chapter's ending.
 2. Editorial panel runs in parallel (see `personas.md` for each specialist's brief):
    Line Editor, Dialogue & Character Doctor, Repetition & Device Auditor, Continuity Checker,
    Audience-Fit Editor, Beta Reader.

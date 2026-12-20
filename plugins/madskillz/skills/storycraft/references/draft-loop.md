@@ -13,6 +13,7 @@ Inputs the Drafter reads before writing:
 - All `bible/*` (characters, world, premise, timeline, style-guide, glossary)
 - `bible/outline.md` — the current chapter's beat(s)
 - Previous chapter file `chapters/(N-1)-<slug>.md` — for voice/tense/ending continuity
+- The shared AI-tells list, `../../writing/anti-ai-tells.md` relative to the skill directory. The orchestrator passes its absolute path to the Drafter, Line Editor, and Editor-in-Chief.
 
 Output: `chapters/NN-<slug>.md` (zero-padded, e.g. `01-opening.md`).
 
@@ -40,7 +41,7 @@ All six reviewers run **concurrently** on the current chapter draft. Each person
 
 | Persona | Focus |
 |---|---|
-| Line Editor | Prose rhythm, clarity, reading-level fit, sentence-level awkwardness |
+| Line Editor | Prose rhythm, clarity, reading-level fit, sentence-level awkwardness, AI-tells in narration |
 | Dialogue & Character Doctor | Natural dialogue, distinct character voices, kills filler beats |
 | Repetition & Device Auditor | Scanner-grounded repetition check + lazy vs. intentional judgment (see `repetition-audit.md`) |
 | Continuity Checker | Diffs draft against `bible/*`; flags contradictions; proposes new-canon bible diffs |
@@ -57,7 +58,7 @@ The Editor-in-Chief receives all panel notes and:
 
 1. **Deduplicates** — merges notes pointing at the same issue.
 2. **Resolves conflicts** — when reviewers disagree: continuity/correctness beats style, style beats nit. Genuine unresolvable conflicts are surfaced at the checkpoint for the user to decide.
-3. **Applies agreed edits** — preserving the author's voice. A note that would flatten or genericize the prose is rejected even if technically "correct." A surfeit of minor edits that collectively blandify the text is grounds to reject the batch.
+3. **Applies agreed edits** — preserving the author's voice. A note that would flatten or genericize the prose is rejected even if technically "correct." A surfeit of minor edits that collectively blandify the text is grounds to reject the batch. Removing an AI-tell does not count as flattening voice.
 4. **Accepts or rejects** each Continuity Checker proposed bible diff; passes accepted diffs to the Bible Keeper.
 
 Output:
