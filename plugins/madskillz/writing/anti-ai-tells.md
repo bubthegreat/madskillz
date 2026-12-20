@@ -100,6 +100,16 @@ From the owner red-lining drafts. These are moves that read as AI, not me:
   **explicit similes with a concrete absurd scenario**: "that's like trying to ride a bicycle and
   shoving a stick in the wheel and then wondering why you crashed." Comparison = "that's like…" +
   physical, slightly absurd, cause-and-effect scene. Never a compressed truism.
+- **Stacked comparisons ("a sound like X or Y") - one comparison, and it has to fit
+  (owner-corrected 2026-12-20).** Flagged on "The hum was growing louder, a sound like distant
+  traffic or a bee trapped in a jar." Two separate faults:
+  - **The spare example.** Offering a second comparison as an alternative is AI hedging between
+    images. Pick one. A second is allowed only for a very specific reason to draw both parallels,
+    where each one shows something the other can't.
+  - **The bad fit.** The comparison must actually resemble the thing described, in the quality
+    being described. Neither distant traffic nor a bee in a jar is reminiscent of that hum. A
+    transformer on a power pole is: "The hum was growing louder, like standing under a
+    transformer." If nothing fits, skip the comparison: "The hum was growing louder."
 - **Setup sized to the joke (refined 2026-08-08).** The earlier "shorter than you think" rule
   over-applied: it is about cutting *elaborate wind-ups*, not amputating setup. A joke or a
   correction needs enough setup to land — give the reader exactly what's required to get it, and
